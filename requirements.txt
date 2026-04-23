@@ -1,0 +1,11 @@
+langchain==1.2.14
+langchain-community==0.4.1
+langchain-openai==1.1.12
+langchain-text-splitters==1.1.1
+langchain-core
+streamlit==1.56.0
+python-dotenv==1.2.2
+faiss-cpu==1.13.2
+pdfminer.six==20231228
+openai
+httpx
